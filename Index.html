@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEMU'TO - Festival de Musique du Togo - 6ème Édition</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="google-site-verification" content="3e3HymKjHUZ2TqjnHzFYgHi1Eof5Gbbe_zWPMvdyV04">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="container nav-inner">
+            <div class="nav-logo">
+                <span class="nav-logo-text">FEMUTO 2025</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#festival" class="nav-link">Le Festival</a>
+                <a href="#programme" class="nav-link">Programme</a>
+                <a href="#dons" class="nav-link">Faire un Don</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text-content">
+                    <h1 class="hero-title">FEMU'TO 2025</h1>
+                    <p class="hero-subtitle">6ème Édition du Festival de Musique du Togo</p>
+                    <p class="hero-text"><strong>29 Octobre 2025 • PALAIS DES CONGRÈS, Lomé, Togo</strong></p>
+
+                    <div class="countdown-container">
+                        <div class="countdown-item">
+                            <span id="days" class="countdown-value">00</span>
+                            <span class="countdown-label">Jours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="hours" class="countdown-value">00</span>
+                            <span class="countdown-label">Heures</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="minutes" class="countdown-value">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="seconds" class="countdown-value">00</span>
+                            <span class="countdown-label">Secondes</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Compteur de dons -->
+                    <div class="donation-counter">
+                        <div class="donation-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <div class="donation-stats">
+                                <span class="amount-raised">Collectés : </span>
+                                <span id="amountRaised">0 FCFA</span>
+                                <span class="amount-goal"> sur 10.000.000 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <a href="#dons" class="btn-primary">Faire un Don</a>
+                        <a href="#programme" class="btn-secondary">Voir le Programme</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-content">
+                    <img src="Blanc-LOGO FEMUTO.png" alt="FEMUTO 2025 - Festival de Musique du Togo" class="hero-image" loading="eager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Dons -->
+    <section id="dons" class="section registration-section">
+        <div class="container">
+            <div class="registration-card">
+                <div class="registration-header">
+                    <h2 class="registration-title">Soutenir le FEMU'TO</h2>
+                    <p class="registration-subtitle">
+                        Votre don contribue à la réussite du plus grand festival musical du Togo
+                    </p>
+                </div>
+                
+                <form id="donationForm" class="registration-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="amount" class="form-label">
+                               <strong>Montant du Don</strong> (à partir de 100 FCFA) <span class="required">*</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Section de paiement -->
+                    <div class="payment-section">
+                        <h3 class="payment-title">Méthode de Paiement</h3>
+                        
+                        <div class="payment-options">
+                            <div class="payment-option">
+                                <label for="payment1" class="payment-label">
+                                    <i class="fas fa-mobile-alt payment-icon"></i>
+                                    FedaPay
+                                </label>
+                            </div>
+                            <div class="payment-option">
+                                <label for="payment2" class="payment-label">
+                                    <i class="fas fa-credit-card payment-icon"></i>
+                                    Carte Bancaire
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="terms-agreement">
+                        <input type="checkbox" id="terms" required class="terms-checkbox">
+                        <label for="terms" class="terms-label">
+                            J'accepte les <a href="#">conditions générales</a> et la <a href="#">politique de confidentialité</a>
+                        </label>
+                    </div>
+                    
+                    <div class="text-center">
+                        <a href="https://me.fedapay.com/femu-to" target="_blank" class="submit-button">
+                            <i class="fas fa-heart"></i> Faire un Don
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Festival -->
+    <section id="festival" class="section about-section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">À Propos du FEMU'TO</h2>
+                <div class="section-divider"></div>
+                <p class="section-text">
+                    Le Festival de Musique du Togo (FEMU'TO) est le plus grand événement musical du pays, réunissant artistes locaux et internationaux pour célébrer la richesse culturelle togolaise.
+                </p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-objectives">
+                    <h3>Objectifs de la Collecte</h3>
+                    <ul class="objective-list">
+                        <li class="objective-item">
+                            <div class="objective-icon">
+                                <div class="objective-dot"></div>
+                            </div>
+                            <p class="objective-text">Organisation Logistique</p>
+                        </li>
+                        <li class="objective-item">
+                            <div class="objective-icon">
+                                <div class="objective-dot"></div>
+                            </div>
+                            <p class="objective-text">Invitation d'artistes nationaux et internationaux</p>
+                        </li>
+                        <li class="objective-item">
+                            <div class="objective-icon">
+                                <div class="objective-dot"></div>
+                            </div>
+                            <p class="objective-text">Sécurité et organisation optimale</p>
+                        </li>
+                        <li class="objective-item">
+                            <div class="objective-icon">
+                                <div class="objective-dot"></div>
+                            </div>
+                            <p class="objective-text">Promotion des artistes togolais</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="about-image">
+                    <img src="imagefemuto.jpeg" alt="FEMUTO - Festival de Musique du Togo" class="about-img" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programme -->
+    <section id="programme" class="section activities-section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Les Temps Forts de l'Edition 5</h2>
+            </div>
+            
+            <div class="video-container">
+                <video id="maVideo" controls playsinline class="festival-video">
+                    <source src="DEMUVO RECAP 5 Edit Red.mp4" type="video/mp4">
+                    Votre navigateur ne supporte pas la lecture de vidéos.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Contact</h2>
+                <div class="section-divider"></div>
+                <p class="section-text">
+                    Pour toute question concernant le festival ou les dons
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt contact-icon"></i>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>+228 91 10 68 68</p>
+                            <p>+228 97 33 87 87</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope contact-icon"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>festivaldesmusiquesdutogo@gmail.com</p>
+                            <p>www.femuto.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt contact-icon"></i>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>Sagbado Logoté sur la route de Segbe</p>
+                            <p>Lomé, Togo</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock contact-icon"></i>
+                        <div>
+                            <h3>Horaires</h3>
+                            <p>Lundi - Vendredi: 8h00 - 17h00</p>
+                            <p>Samedi: 8h00 - 14h00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmationModal" class="confirmation-modal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2 class="modal-title">Don Réussi!</h2>
+            <p class="modal-text">
+                Votre don a été traité avec succès. Merci pour votre soutien au FEMUTO!
+            </p>
+            <div class="payment-details">
+                <p><strong>ID de transaction:</strong> <span id="transactionId">TX-65874291</span></p>
+                <p><strong>Montant du don:</strong> <span id="paymentAmount">0 FCFA</span></p>
+                <p><strong>Méthode:</strong> <span id="paymentMethod">FedaPay</span></p>
+            </div>
+            <button onclick="closeConfirmationModal()" class="modal-button">
+                Retour à l'accueil
+            </button>
+        </div>
+    </div>
+
+    <script defer src="script.js"></script>
+</body>
+</html>
